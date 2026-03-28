@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Muhammad Athari Alief</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --accent: #10b981;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #2563eb 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -60px auto 50px;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 { margin-bottom: 0.5rem; font-size: 2.5rem; }
+        .subtitle { font-size: 1.2rem; color: #cbd5e1; margin-top: 0; font-weight: 300; }
+
+        .section { margin-bottom: 3rem; }
+        .section-title {
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            background: #f1f5f9;
+            padding: 1.5rem;
+            border-radius: 10px;
+        }
+
+        .reason-box {
+            background-color: #eff6ff;
+            border-left: 5px solid var(--primary);
+            padding: 1.5rem;
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .tag {
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin: 5px 2px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer { text-align: center; padding: 3rem; color: #64748b; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Muhammad Athari Alief</h1>
+    <p class="subtitle">Software Engineer Enthusiast | Student at MTsN 38 Jakarta</p>
+</header>
+
+<div class="container">
+    <div class="section">
+        <h2 class="section-title">Profil Pribadi</h2>
+        <div class="info-grid">
+            <div><strong>TTL:</strong> Jakarta, 14 Juni 2012</div>
+            <div><strong>Umur:</strong> 14 Tahun</div>
+            <div><strong>Sekolah:</strong> MTsN 38 Jakarta</div>
+            <div><strong>Lokasi:</strong> Jakarta, Indonesia</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Mengapa Saya Melamar?</h2>
+        <div class="reason-box">
+            "Meskipun saya masih berstatus pelajar, saya memiliki dedikasi tinggi dalam dunia pengembangan perangkat lunak. Saya ingin berkontribusi di sini karena perusahaan ini dikenal dengan inovasinya, dan saya ingin belajar langsung dari para profesional sambil memberikan perspektif baru sebagai generasi digital asli. Saya percaya usia bukan batasan untuk menciptakan solusi melalui baris kode."
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Proyek Saya</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>School Task Manager</h3>
+                <p>Aplikasi web sederhana untuk mencatat tugas sekolah menggunakan HTML, CSS, dan JavaScript lokal storage.</p>
+                <span class="tag">JS</span> <span class="tag">HTML</span>
+            </div>
+            <div class="project-card">
+                <h3>Personal Landing Page</h3>
+                <p>Membangun desain web responsif untuk profil pribadi dengan performa loading yang cepat.</p>
+                <span class="tag">CSS Grid</span> <span class="tag">Responsive</span>
+            </div>
+            <div class="project-card">
+                <h3>Logic Calculator</h3>
+                <p>Program kalkulator berbasis web untuk membantu perhitungan matematika dasar teman-teman sekelas.</p>
+                <span class="tag">Algorithm</span> <span class="tag">Web</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" style="text-align: center;">
+        <h2 class="section-title">Hubungi Saya</h2>
+        <p>Saya sangat bersemangat untuk mendiskusikan bagaimana saya bisa berkontribusi.</p>
+        <p style="font-size: 1.2rem; font-weight: bold; color: var(--dark);">jojoathari@gmail.com</p>
+        <a href="mailto:jojoathari@gmail.com" class="contact-btn">Kirim Email Sekarang</a>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Muhammad Athari Alief. <br>
+    Built with passion from Jakarta.
+</footer>
+
+</body>
+</html>
